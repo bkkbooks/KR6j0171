@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6j0171/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0171/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 孔雀王呪經
+  identifiers:
+    krp: KR6j0171
+    cbeta: T19n0984
+    cbeta_old_id: T19n0984
+    authorityid: CA0001923
+    json_key: T0984
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0984.xml
+    old_id: T19n0984
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0171_000-T.yaml, hash: 'sha256:7138f5ae10457451134ec153f2b1445af3958382109ee978fd9457bac81d2821'}
+  - {seq: 1, filename: KR6j0171_001-T.yaml, hash: 'sha256:8b410e170e9c54e2259b2afa5c3b7b8774c3dd30e3929f214d3b8ac9068ea3c1'}
+  - {seq: 2, filename: KR6j0171_002-T.yaml, hash: 'sha256:fbaff8bab691dc5792cc8f4927dd26ca53724ef8ef72899ca8f4346a7e4569a5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0171_000-T.markers.yaml, hash: 'sha256:ec03983968b652ea0bd4b004e9f3135d9356356851d039bf59f01dcfaa96259d'}
+  - {seq: 1, role: markers, filename: assets/KR6j0171_001-T.markers.yaml, hash: 'sha256:1d2685998cd243ed65e76af3becfc6ed0cd579d1d53df4b50b52c7fbc2009ff7'}
+  - {seq: 2, role: markers, filename: assets/KR6j0171_002-T.markers.yaml, hash: 'sha256:78a0678d331a47dadad86ababf002c05d3e435b3afaee9c17184c0ba62dd1916'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0171_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7425
+  label: 孔雀王呪經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0171_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8828
+  label: 孔雀王呪經卷下
+  type: juan
+  level: 1
+hash: sha256:7bd1b3be49bb811674bb5de83cd55d4a6fa826f9ffcc401496a8dd82c69a5aed
