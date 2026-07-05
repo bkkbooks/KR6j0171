@@ -31,11 +31,12 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0171_000.yaml, hash: 'sha256:7138f5ae10457451134ec153f2b1445af3958382109ee978fd9457bac81d2821'}
-  - {seq: 1, filename: KR6j0171_001.yaml, hash: 'sha256:566d0433653b1dca03f6db668f7fd9de0f36f1d1fbf05f072a26a3aa9908ea40'}
-  - {seq: 2, filename: KR6j0171_002.yaml, hash: 'sha256:509f94b6452ca85dbc78f724e5ad666e43222b839162f73c71bb3fd01ae6d620'}
+  - {seq: 1, filename: KR6j0171_001.yaml, hash: 'sha256:8b410e170e9c54e2259b2afa5c3b7b8774c3dd30e3929f214d3b8ac9068ea3c1'}
+  - {seq: 2, filename: KR6j0171_002.yaml, hash: 'sha256:fbaff8bab691dc5792cc8f4927dd26ca53724ef8ef72899ca8f4346a7e4569a5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0171_001.markers.yaml, hash: 'sha256:0cdab61d416ce9b945ca08d526e2ca7db752c554ba03fb0f7440cfd76d7c8d62'}
-  - {seq: 2, role: markers, filename: assets/KR6j0171_002.markers.yaml, hash: 'sha256:2aceae23715b00554907ebfe7536026f6c36af1552644aa90017ffd8aa10f9f5'}
+  - {seq: 0, role: markers, filename: assets/KR6j0171_000.markers.yaml, hash: 'sha256:37e17c62b2ee01fb0a9a355b5a1315a94b5c02d1f2fa18f084f41dec9d2a65d8'}
+  - {seq: 1, role: markers, filename: assets/KR6j0171_001.markers.yaml, hash: 'sha256:da7a83ffa8f0884b2df8d0cf74033d3990cb5b16f39e03e2549054410121fa36'}
+  - {seq: 2, role: markers, filename: assets/KR6j0171_002.markers.yaml, hash: 'sha256:4aa510ec326fb218fcbd5e2ae1fb332127cabcbfee85d267a7e56e27bb5dcf8f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -57,7 +58,4 @@ table_of_contents:
   label: 孔雀王呪經卷下
   type: juan
   level: 1
-hash: sha256:af40cdd913548d7b35e15b02ca6f6d1f1a18ac07cfbc7b5a7dd5c2805f5edfc6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7132646956d8ed682d54b9590fa6da57a952fc9ed665b6686656272181fbaf95
